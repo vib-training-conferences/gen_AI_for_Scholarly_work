@@ -1,0 +1,13 @@
+# Inputs are never committed: copyright, unpublished data, size.
+inputs/*
+!inputs/.gitkeep
+
+# Build artefacts
+dist/
+
+# Secrets
+.env
+*.key
+
+# OS noise
+.DS_Store

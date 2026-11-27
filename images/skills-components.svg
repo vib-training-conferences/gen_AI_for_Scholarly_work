@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1586"
+     height="998"
+     viewBox="0 0 1586 998"
+     role="img"
+     aria-labelledby="title desc">
+
+  <title id="title">Skills diagram in VIB brand colors</title>
+
+  <desc id="desc">
+    Skills connects to Does a job the same way, every time,
+    which branches to Steps, Rules, Examples, and When to use it.
+  </desc>
+
+  <defs>
+    <marker id="arrow"
+            viewBox="0 0 14 14"
+            refX="12"
+            refY="7"
+            markerWidth="12"
+            markerHeight="12"
+            orient="auto">
+      <path d="M2 2 C6 4 9 5 12 7 C9 8 6 10 3 12"
+            fill="none"
+            stroke="#1B2944"
+            stroke-width="2.1"
+            stroke-linecap="round"
+            stroke-linejoin="round"/>
+    </marker>
+
+    <style>
+      .box {
+        stroke-width: 4;
+        stroke-linejoin: round;
+      }
+
+      .arrow {
+        fill: none;
+        stroke: #1B2944;
+        stroke-width: 4.5;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        marker-end: url(#arrow);
+      }
+
+      .dash {
+        fill: none;
+        stroke: #1B2944;
+        stroke-width: 4.5;
+        stroke-linecap: round;
+        stroke-dasharray: 17 14;
+      }
+
+      .label {
+        font-family: "Comic Sans MS", "Segoe Print",
+                     "Bradley Hand", cursive;
+        fill: #1B2944;
+        text-anchor: middle;
+        dominant-baseline: middle;
+      }
+    </style>
+  </defs>
+
+  <!-- White background -->
+  <rect width="1586"
+        height="998"
+        fill="#FFFFFF"/>
+
+  <!-- Dashed connection from Skills -->
+  <path class="dash"
+        d="M267 480
+           C312 480 340 480 384 480"/>
+
+  <!-- Arrow to Steps -->
+  <path class="arrow"
+        d="M799 374
+           C894 256 1007 121 1082 79
+           C1129 52 1176 80 1218 96"/>
+
+  <!-- Arrow to Rules -->
+  <path class="arrow"
+        d="M1003 374
+           C1064 337 1120 346 1216 350"/>
+
+  <!-- Arrow to Examples -->
+  <path class="arrow"
+        d="M1005 582
+           C1073 620 1111 616 1172 610"/>
+
+  <!-- Arrow to When to use it -->
+  <path class="arrow"
+        d="M799 583
+           C894 690 1003 817 1076 872
+           C1095 887 1112 893 1121 865"/>
+
+  <!-- Skills -->
+  <path class="box"
+        d="M12 409
+           L267 409
+           L267 550
+           L12 550 Z"
+        fill="#D9F2F3"
+        stroke="#42B7BA"/>
+
+  <!-- Central description -->
+  <path class="box"
+        d="M385 374
+           L1007 374
+           L1008 584
+           L384 584 Z"
+        fill="#F2F6F7"
+        stroke="#1B2944"/>
+
+  <!-- Steps -->
+  <path class="box"
+        d="M1227 24
+           L1487 24
+           L1487 164
+           L1227 164 Z"
+        fill="#C5EBEC"
+        stroke="#42B7BA"/>
+
+  <!-- Rules -->
+  <path class="box"
+        d="M1228 280
+           L1486 280
+           L1487 421
+           L1228 421 Z"
+        fill="#87D2D4"
+        stroke="#1B2944"/>
+
+  <!-- Examples -->
+  <path class="box"
+        d="M1184 538
+           L1528 538
+           L1529 678
+           L1184 678 Z"
+        fill="#D6E4E8"
+        stroke="#42B7BA"/>
+
+  <!-- When to use it -->
+  <path class="box"
+        d="M1128 794
+           L1585 794
+           L1585 934
+           L1128 934 Z"
+        fill="#E7F6F6"
+        stroke="#1B2944"/>
+
+  <!-- Labels -->
+  <text class="label"
+        x="140"
+        y="480"
+        font-size="34">
+    Skills
+  </text>
+
+  <text class="label"
+        x="696"
+        y="480"
+        font-size="34">
+    Does a job the same way, every time
+  </text>
+
+  <text class="label"
+        x="1357"
+        y="95"
+        font-size="34">
+    Steps
+  </text>
+
+  <text class="label"
+        x="1357"
+        y="351"
+        font-size="34">
+    Rules
+  </text>
+
+  <text class="label"
+        x="1357"
+        y="609"
+        font-size="34">
+    Examples
+  </text>
+
+  <text class="label"
+        x="1357"
+        y="865"
+        font-size="33">
+    When to use it
+  </text>
+
+</svg>

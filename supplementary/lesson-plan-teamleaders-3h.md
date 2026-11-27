@@ -34,7 +34,7 @@ Three rules are stated at the start and repeated at every debrief:
 |---|---|---|---|---|
 | 00:00–00:10 | Frame the session and the reproducibility thread | Participants can state why prompts and inputs are research materials | Short lecture + show the provenance log template | Slides, `AI-provenance-log.md` template |
 | 00:10–00:15 | Orientation: Claude Desktop interface | Participants can locate Projects, file upload, connectors, Skills | Live demo (5 min, no slides) | `supplementary/demo01-ClaudeDesktop-orientation.md` |
-| 00:15–00:30 | Exercise 20 — set up a reproducible Project | Participants have a Project with project instructions, a session folder and a provenance log | Hands-on, pairs | `exercises/exercise20_ClaudeDesktop-Project-setup.md` |
+| 00:15–00:30 | Exercise 20 — set up a reproducible Project | Participants have a Project with project instructions, a session folder and a provenance log | Hands-on | `exercises/exercise20_ClaudeDesktop-Project-setup.md` |
 | 00:30–00:35 | Debrief block 1 | Participants compare project instructions | Plenary, 3 pairs read theirs aloud | Flipchart / HackMD |
 | 00:35–01:05 | Exercise 21 — extract re-usable content from a publication | Participants can produce a structured, verifiable extraction (claims, methods, parameters, data availability) from a PDF | Hands-on, pairs; 5 min plenary debrief at the end | `exercises/exercise21_Extracting-content-for-reuse.md`, PDFs in `supplementary/` |
 | 01:05–01:40 | Exercise 22 — from a figure to a runnable script | Participants can turn a published graphic into a documented R or Python script and judge where it is under-determined | Hands-on, pairs; 5 min debrief | `exercises/exercise22_Figure-to-analysis-script.md` |

@@ -3,7 +3,7 @@
 Goal: turn one publication into structured, **checkable** content you could re-use — in a review, a
 grant background section, a methods comparison, or an interactive summary for your group meeting.
 
-Grouping: in pairs
+Grouping: alone, review in pairs
 Time: 30 min (25 min work + 5 min plenary)
 
 ## Step 1: Choose your publication (2 min)
@@ -21,7 +21,7 @@ Ask for a table, never prose. Prose cannot be checked; a table with locations ca
 ```
 From the attached PDF only, extract:
 
-| # | Claim | Evidence type (figure/table/text) | Location (page, figure or table number) | Quantitative value + unit | My confidence it is stated verbatim |
+| DOI | # | Claim | Evidence type (figure/table/text) | Location (page, figure or table number) | Quantitative value + unit | My confidence it is stated verbatim |
 
 Rules:
 - One row per distinct claim in the Results.

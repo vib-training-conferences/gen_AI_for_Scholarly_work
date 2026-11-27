@@ -1,0 +1,206 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1586"
+     height="998"
+     viewBox="0 0 1586 998"
+     role="img"
+     aria-labelledby="title desc">
+
+  <title id="title">Claude setup and personalization diagram</title>
+  <desc id="desc">
+    A setup box connects to Claude answers like it knows you,
+    which branches to Privacy, Usage limits, Import from ChatGPT,
+    and General instructions.
+  </desc>
+
+  <defs>
+    <marker id="arrow"
+            viewBox="0 0 12 12"
+            refX="10.5"
+            refY="6"
+            markerWidth="10"
+            markerHeight="10"
+            orient="auto-start-reverse">
+      <path d="M1,1 L11,6 L1,11"
+            fill="none"
+            stroke="#1c1c1c"
+            stroke-width="1.7"
+            stroke-linecap="round"
+            stroke-linejoin="round"/>
+    </marker>
+
+    <style>
+      .box {
+        stroke-width: 3;
+      }
+
+      .line {
+        fill: none;
+        stroke: #1c1c1c;
+        stroke-width: 3.2;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        marker-end: url(#arrow);
+      }
+
+      .dash {
+        fill: none;
+        stroke: #1c1c1c;
+        stroke-width: 3;
+        stroke-dasharray: 14 12;
+      }
+
+      .label {
+        font-family: "Comic Sans MS", "Segoe Print",
+                     "Bradley Hand", cursive;
+        fill: #111111;
+        text-anchor: middle;
+        dominant-baseline: middle;
+      }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1586"
+        height="998"
+        fill="#fbfbfd"/>
+
+  <!-- Connectors -->
+  <path class="dash"
+        d="M317 467
+           C352 467 379 468 414 468"/>
+
+  <path class="line"
+        d="M756 372
+           C816 298 900 190 961 128
+           C1014 75 1069 96 1143 120"/>
+
+  <path class="line"
+        d="M923 374
+           C968 343 1008 345 1102 354"/>
+
+  <path class="line"
+        d="M920 559
+           C964 585 984 584 1024 581"/>
+
+  <path class="line"
+        d="M756 560
+           C825 646 905 745 976 811
+           C998 831 1012 838 1032 814"/>
+
+  <!-- Set up -->
+  <rect class="box"
+        x="84"
+        y="404"
+        width="233"
+        height="127"
+        fill="#c9f3c9"
+        stroke="#4b9e63"/>
+
+  <!-- Central box -->
+  <rect class="box"
+        x="414"
+        y="373"
+        width="516"
+        height="188"
+        fill="#f0f1f3"
+        stroke="#55585b"/>
+
+  <!-- Privacy -->
+  <rect class="box"
+        x="1156"
+        y="58"
+        width="245"
+        height="126"
+        fill="#afd5f4"
+        stroke="#397aa7"/>
+
+  <!-- Usage limits -->
+  <rect class="box"
+        x="1111"
+        y="288"
+        width="336"
+        height="125"
+        fill="#fff1a8"
+        stroke="#d49a32"/>
+
+  <!-- Import from ChatGPT -->
+  <rect class="box"
+        x="1029"
+        y="518"
+        width="499"
+        height="127"
+        fill="#c8bdf7"
+        stroke="#6650b7"/>
+
+  <!-- General instructions -->
+  <rect class="box"
+        x="1040"
+        y="750"
+        width="478"
+        height="126"
+        fill="#f8dcae"
+        stroke="#b66d2e"/>
+
+  <!-- Inner outlined label -->
+  <rect x="1119"
+        y="783"
+        width="321"
+        height="51"
+        rx="17"
+        fill="#fff8ed"
+        stroke="#ffffff"
+        stroke-width="5"/>
+
+  <rect x="1124"
+        y="788"
+        width="311"
+        height="41"
+        rx="13"
+        fill="none"
+        stroke="#c58b63"
+        stroke-width="3"/>
+
+  <!-- Text -->
+  <text class="label"
+        x="201"
+        y="469"
+        font-size="31">
+    Set up
+  </text>
+
+  <text class="label"
+        x="672"
+        y="469"
+        font-size="31">
+    Claude answers like it knows you
+  </text>
+
+  <text class="label"
+        x="1279"
+        y="122"
+        font-size="31">
+    Privacy
+  </text>
+
+  <text class="label"
+        x="1279"
+        y="352"
+        font-size="31">
+    Usage limits
+  </text>
+
+  <text class="label"
+        x="1279"
+        y="582"
+        font-size="31">
+    Import from ChatGPT
+  </text>
+
+  <text class="label"
+        x="1279"
+        y="809"
+        font-size="30">
+    General instructions
+  </text>
+
+</svg>

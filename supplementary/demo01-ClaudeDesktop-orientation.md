@@ -12,6 +12,7 @@
 - [ ] Create a Project named **`DEMO — structure prediction`**. Attach the 3 PDFs.
 - [ ] Write its project instructions, including the hard rule: *"Answer only from the attached
       sources. If something is not in the sources, write NOT IN SOURCES."*
+      Use Project instruction 1 in `supplementary/example-instructions.md` as the starting point.
 - [ ] Run the Step 4 question below **once in rehearsal** and note what it actually answers.
 - [ ] Screenshot every screen you intend to show → one fallback slide. Network failures are not rare.
 

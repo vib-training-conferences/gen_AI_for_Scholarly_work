@@ -25,11 +25,15 @@ folder and are referenced from the body.
 
 ## Step 2: Zip the folder
 
-Zip the **folder**, not its contents:
+Zip the **folder**, not its contents. The template includes a script that does this and refuses to build a broken zip:
 
 ```bash
-cd .claude/skills && zip -r ea-intro-planner.zip ea-intro-planner
+scripts/zip-skill.sh my-skill-name
 ```
+
+It checks that the folder name equals `name:` in the frontmatter and that the first zip entry is the folder. The result is in `dist/` (ignored by git; the folder under `skills/` is the source).
+
+To install a skill from the course repository instead, copy its folder into `skills/` first, e.g. `.claude/skills/ea-intro-planner/`.
 
 Open the zip and confirm the first entry is the folder, not `SKILL.md`. This is the single most
 common installation failure.

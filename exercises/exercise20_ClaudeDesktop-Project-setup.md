@@ -6,40 +6,31 @@ that your context becomes **explicit and shareable** instead of living in a priv
 Grouping: in pairs
 Time: 15 min
 
-## Step 1: Create a session folder on your laptop
+## Step 1: Get the project template
 
-Create `~/claude-workshop/` with three subfolders:
+Use the template in the course repository: `templates/claude-project-template/`.
 
-```
-claude-workshop/
-├── inputs/      # PDFs, CSVs — never edited
-├── outputs/     # tables, scripts, outlines produced today
-└── AI-provenance-log.md
-```
+- Copy the folder `templates/claude-project-template/` to `~/claude-workshop/`. Git is not required.
+- Optional, if you use git: run `git init` in `~/claude-workshop/` and make any remote repository **private**.
 
-Copy the PDFs from the shared folder (or your own publication) into `inputs/`.
+Copy the PDFs from the shared folder (or your own publication) into `inputs/`. This folder is ignored
+by git on purpose: paywalled PDFs and unpublished manuscripts must not end up in a repository. Record
+each DOI in `sources.md` instead.
 
-## Step 2: Create the provenance log
+## Step 2: Open the provenance log
 
-Create `AI-provenance-log.md` with this header and nothing else yet:
-
-```markdown
-# AI provenance log — <your names> — <date>
-
-| Date | Model/version | Exercise | Input files | Prompt | Output artefact | Verified against source | Residual risk |
-|---|---|---|---|---|---|---|---|
-```
+The template already contains `AI-provenance-log.md` with the header. Add your names and the date at the top.
 
 Find the model and version you are actually running: Claude Desktop → Settings, and the model name
 shown in the chat. Write it down. "Claude" is not a version.
 
 ## Step 3: Create a Project
 
-In Claude Desktop, create a Project named `Workshop <your name>`. Attach the PDFs from `inputs/`.
+In Claude Desktop, create a Project named `Workshop <your name>`. Add the folder `~/claude-workshop/` as the project folder.
 
 ## Step 4: Write project instructions
 
-Project instructions are the part a colleague can be handed. Write 5–10 lines covering:
+Project instructions are the part a colleague can be handed. Edit `project-instructions.md` in the template (it is the authoritative copy; paste it into the app). Cover 5–10 lines:
 
 - who you are and what field you work in (the model cannot guess your conventions);
 - what you want it to do by default (e.g. "always answer with a table that cites the page or figure number");
