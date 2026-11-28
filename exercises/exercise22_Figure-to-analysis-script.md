@@ -3,8 +3,7 @@
 Goal: reconstruct a published graphic as a documented R or Python script — and, more importantly,
 produce the list of everything the figure does **not** tell you.
 
-Grouping: in pairs. **Role split: the person with less coding experience drives the conversation and
-interrogates the assumptions; the other reads the code critically.** Do not swap this around.
+Grouping: single person. **Role split: the person with less coding experience drives the conversation and interrogates the assumptions; the other reads the code critically.** Do not swap this around.
 
 Time: 35 min (30 min work + 5 min debrief)
 
@@ -35,11 +34,7 @@ Read the INFERRED items aloud to each other. Those are the reproducibility gaps.
 You almost certainly do not have the underlying data. That is realistic and it is the point.
 
 ```
-Write R (or Python) code that generates a synthetic dataset consistent with the
-specification above: same variables, same units, same approximate ranges and
-group sizes. Set an explicit random seed. Add a comment block at the top stating
-clearly that this is SYNTHETIC data generated for a figure-reconstruction
-exercise and must never be presented as the published data.
+
 ```
 
 The seed is non-negotiable. Without it, the script is not reproducible even on your own machine.
@@ -56,6 +51,21 @@ that synthetic dataset. Requirements:
 - list the package dependencies at the top.
 ```
 
+or 
+
+```
+Based on the printed version Figure 5 a, left graphics, write R (or Python) code that generates a synthetic dataset consistent with the specification above: same variables, same units, same approximate ranges and group sizes. Set an explicit random seed if relevant. 
+
+- the script runs top to bottom in a fresh session with no manual steps;
+- every non-obvious choice carries a comment saying whether it came from the
+  paper or from your inference;
+- the script prints sessionInfo() (R) or the package versions (Python) at the end;
+- list the package dependencies at the top.
+
+Create an environment file (e.g. micromamba) with which the graph could be reproduced. Create the associated input file(s) e.g. CSV file with the corresponding minimal headers. Create the synthetic data underpinning the graphs. Add a comment block at the top stating clearly that this is SYNTHETIC data generated for a figure-reconstruction exercise and must never be presented as the published data. Write it in the figure scripts folder. 
+Write out a markdown file with the description of how to reproduce this figure creation. What do I have to install stepwise to re-run your analysis?
+```
+
 Run it. It will probably fail the first time — that is normal. Paste the error back rather than
 describing it, and iterate.
 
@@ -68,8 +78,7 @@ statistical test and its assumptions, multiple-testing correction, exclusion
 criteria, batch handling, software versions, and the raw data location.
 ```
 
-Compare it with the "MISSING" table from Exercise 21. The overlap is your reproducibility verdict on
-this paper.
+Compare it with the "MISSING" table from Exercise 21. The overlap is your reproducibility verdict on this paper.
 
 ## Step 6: Save and log (4 min)
 
@@ -79,6 +88,5 @@ list. Append the provenance row, including the exact model version and the rando
 ## Debrief (5 min)
 
 - Which inferred assumption would most change the conclusion if it were wrong?
-- The script reproduces *the appearance* of the figure, not the finding. Where is the line, and how
-  would you explain it to a PhD student who is excited by this?
+- The script reproduces *the appearance* of the figure, not the finding. Where is the line, and how would you explain it to a PhD student who is excited by this?
 - What would you now require from your own group when they submit a figure?

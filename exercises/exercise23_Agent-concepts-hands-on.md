@@ -1,7 +1,6 @@
 # Exercise 23: Agent concepts, hands-on
 
-Goal: feel the difference between a chatbot and an agent, and identify the four control points you
-would have to set as a group leader before letting your team run agents on lab data.
+Goal: feel the difference between a chatbot and an agent, and identify the four control points you would have to set as a group leader before letting your team run agents on lab data.
 
 Grouping: in pairs
 Time: 15 min (after a 5-minute framing)
@@ -64,8 +63,7 @@ For your own research group, write one sentence per control point in `outputs/ag
 
 ## Step 4: The reproducibility question
 
-An agent's run is a **trajectory**, not a single prompt. Re-running it will not reproduce the same
-sequence of steps.
+An agent's run is a **trajectory**, not a single prompt. Re-running it will not reproduce the same sequence of steps.
 
 In your pair, answer in two sentences each, in the provenance log:
 

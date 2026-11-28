@@ -57,11 +57,9 @@ re-upload, and test again.
 
 ## Step 5: Version it like code
 
-In your provenance log, record: skill name, version (add `metadata: version:` to the frontmatter if
-it is yours), date installed, and where the authoritative copy lives.
+In your provenance log, record: skill name, version (add `metadata: version:` to the frontmatter if it is yours), date installed, and where the authoritative copy lives.
 
-A Skill that only exists in one person's Claude Desktop is not a group procedure. The authoritative
-copy belongs in a git repository; the zip is a build artefact.
+A Skill that only exists in one person's Claude Desktop is not a group procedure. The authoritative copy belongs in a git repository; the zip is a build artefact.
 
 ### Discuss (2 min)
 
