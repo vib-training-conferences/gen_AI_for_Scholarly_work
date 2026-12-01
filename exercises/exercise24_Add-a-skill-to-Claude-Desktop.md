@@ -1,17 +1,16 @@
 # Exercise 24: Add a Skill to Claude Desktop
 
-A Skill turns "Alex has a clever prompt" into "the group has a documented, versioned procedure".
+A Skill turns "Wilma has a clever prompt" into "the group has a documented, versioned procedure".
 This exercise installs one and checks that it triggers.
 
 Grouping: in pairs
 Time: 10 min
 
-Prerequisite: Exercise 17A (frontmatter) — you should understand what `name` and `description` do.
+Prerequisite: Exercise XX — you should understand what `name` and `description` do.
 
 ## Step 1: Get the skill folder
 
-Either use the SKILL.md you drafted in Exercise 17A/17B, or take a ready one from the workshop
-repository: `.claude/skills/ea-intro-planner/`.
+Either use the SKILL.md you drafted in Exercise 17A/17B, or take a ready one from the workshop repository: `skills/ea-intro-planner/`.
 
 The folder structure is fixed:
 

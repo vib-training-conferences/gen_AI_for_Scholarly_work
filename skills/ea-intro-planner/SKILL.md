@@ -1,6 +1,10 @@
 ---
 name: ea-intro-planner
-description: "Plan and scaffold an academic introduction section from source papers, context, or rough notes. Use this skill whenever Ilya wants to structure an intro, outline a paper's opening, map the literature into a writing plan, figure out what paragraphs an introduction needs, or asks \"what should my intro cover?\", \"help me plan my introduction\", \"outline an intro from these papers\", \"what topics should I introduce?\", \"scaffold my intro section\", \"turn these papers into an intro plan\", or \"structure my background section\". Also trigger when the user uploads or pastes papers/abstracts and wants to know what to write about — even if they don't say \"introduction\" explicitly. This skill does NOT write the prose; it produces a clear paragraph-by-paragraph blueprint that guides writing. For the actual prose, hand off to ea-academic-writer."
+description: "Plan and scaffold an academic introduction section from source papers, context, or rough notes. Use this skill whenever I wants to structure an intro, outline a paper's opening, map the literature into a writing plan, figure out what paragraphs an introduction needs, or asks \"what should my intro cover?\", \"help me plan my introduction\", \"outline an intro from these papers\", \"what topics should I introduce?\", \"scaffold my intro section\", \"turn these papers into an intro plan\", or \"structure my background section\". Also trigger when the user uploads or pastes papers/abstracts and wants to know what to write about — even if they don't say \"introduction\" explicitly. This skill does NOT write the prose; it produces a clear paragraph-by-paragraph blueprint that guides writing. For the actual prose, hand off to ea-academic-writer."
+license: MIT
+metadata:
+  author: "lnilya"
+  version: "0.1.0"
 ---
 
 # EA Introduction Planner
