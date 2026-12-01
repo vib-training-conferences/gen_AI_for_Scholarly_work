@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1586"
+     height="998"
+     viewBox="0 0 1586 998"
+     role="img"
+     aria-labelledby="title desc">
+
+  <title id="title">Projects remembers your work diagram</title>
+
+  <desc id="desc">
+    Projects connects to Remembers your work, which branches to
+    Instructions, Knowledge, Memory, and Chats.
+  </desc>
+
+  <defs>
+    <marker id="arrow"
+            viewBox="0 0 14 14"
+            refX="12"
+            refY="7"
+            markerWidth="12"
+            markerHeight="12"
+            orient="auto">
+      <path d="M2 2 C6 4 9 5 12 7 C9 8 6 10 3 12"
+            fill="none"
+            stroke="#202020"
+            stroke-width="2.1"
+            stroke-linecap="round"
+            stroke-linejoin="round"/>
+    </marker>
+
+    <style>
+      .box {
+        stroke-width: 4;
+        stroke-linejoin: round;
+      }
+
+      .arrow {
+        fill: none;
+        stroke: #202020;
+        stroke-width: 5;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        marker-end: url(#arrow);
+      }
+
+      .dash {
+        fill: none;
+        stroke: #202020;
+        stroke-width: 5;
+        stroke-linecap: round;
+        stroke-dasharray: 20 18;
+      }
+
+      .label {
+        font-family: "Comic Sans MS", "Segoe Print",
+                     "Bradley Hand", cursive;
+        fill: #0c0c0c;
+        text-anchor: middle;
+        dominant-baseline: middle;
+      }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1586"
+        height="998"
+        fill="#fbfbfd"/>
+
+  <!-- Dashed connection from Projects -->
+  <path class="dash"
+        d="M347 510
+           C392 510 421 510 462 510"/>
+
+  <!-- Arrow to Instructions -->
+  <path class="arrow"
+        d="M835 438
+           C907 348 1011 224 1121 108
+           C1144 84 1163 75 1181 96"/>
+
+  <!-- Arrow to Knowledge -->
+  <path class="arrow"
+        d="M963 439
+           C1032 410 1095 381 1188 378"/>
+
+  <!-- Arrow to Memory -->
+  <path class="arrow"
+        d="M962 578
+           C1051 615 1118 652 1217 638"/>
+
+  <!-- Arrow to Chats -->
+  <path class="arrow"
+        d="M833 579
+           C909 678 1014 804 1119 894
+           C1162 930 1198 934 1239 902"/>
+
+  <!-- Projects box -->
+  <path class="box"
+        d="M34 437
+           L346 437
+           L344 580
+           L34 579 Z"
+        fill="#f5cccc"
+        stroke="#c94949"/>
+
+  <!-- Remembers your work box -->
+  <path class="box"
+        d="M463 437
+           L1071 438
+           L1072 579
+           L462 579 Z"
+        fill="#f0f1f3"
+        stroke="#5d5d5d"/>
+
+  <!-- Instructions box -->
+  <path class="box"
+        d="M1190 50
+           L1577 50
+           L1577 192
+           L1189 192 Z"
+        fill="#c8f2c8"
+        stroke="#4b9d59"/>
+
+  <!-- Knowledge box -->
+  <path class="box"
+        d="M1199 309
+           L1567 309
+           L1570 450
+           L1198 450 Z"
+        fill="#afd5f5"
+        stroke="#377bae"/>
+
+  <!-- Memory box -->
+  <path class="box"
+        d="M1227 568
+           L1537 568
+           L1538 709
+           L1226 709 Z"
+        fill="#c9bef7"
+        stroke="#6947bd"/>
+
+  <!-- Chats box -->
+  <path class="box"
+        d="M1253 825
+           L1512 825
+           L1513 968
+           L1253 968 Z"
+        fill="#fff0aa"
+        stroke="#de9b28"/>
+
+  <!-- Labels -->
+  <text class="label"
+        x="190"
+        y="510"
+        font-size="44">
+    Projects
+  </text>
+
+  <text class="label"
+        x="767"
+        y="510"
+        font-size="45">
+    Remembers your work
+  </text>
+
+  <text class="label"
+        x="1383"
+        y="121"
+        font-size="45">
+    Instructions
+  </text>
+
+  <text class="label"
+        x="1384"
+        y="380"
+        font-size="44">
+    Knowledge
+  </text>
+
+  <text class="label"
+        x="1382"
+        y="640"
+        font-size="44">
+    Memory
+  </text>
+
+  <text class="label"
+        x="1383"
+        y="897"
+        font-size="44">
+    Chats
+  </text>
+
+</svg>

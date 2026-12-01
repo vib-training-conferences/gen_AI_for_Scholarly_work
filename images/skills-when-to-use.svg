@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1958"
+     height="376"
+     viewBox="0 0 1958 376"
+     role="img"
+     aria-labelledby="title desc">
+
+  <title id="title">Four-step icon workflow in VIB brand colors</title>
+
+  <desc id="desc">
+    Four rounded cards connected by dashed arrows. The cards contain
+    an open book, an asterisk, a checklist, and repeat arrows.
+  </desc>
+
+  <!--
+    Icons adapted from Lucide Icons.
+    ISC License: https://lucide.dev/license
+  -->
+
+  <defs>
+    <filter id="shadow"
+            x="-20%"
+            y="-20%"
+            width="140%"
+            height="150%">
+      <feDropShadow dx="0"
+                    dy="8"
+                    stdDeviation="9"
+                    flood-color="#1B2944"
+                    flood-opacity="0.13"/>
+    </filter>
+
+    <pattern id="dots"
+             width="44"
+             height="44"
+             patternUnits="userSpaceOnUse">
+      <circle cx="30"
+              cy="16"
+              r="1.25"
+              fill="#1B2944"
+              opacity="0.12"/>
+    </pattern>
+
+    <marker id="arrow"
+            viewBox="0 0 14 14"
+            refX="12"
+            refY="7"
+            markerWidth="10"
+            markerHeight="10"
+            orient="auto">
+      <path d="M2 2 L12 7 L2 12"
+            fill="none"
+            stroke="#42B7BA"
+            stroke-width="2.2"
+            stroke-linecap="round"
+            stroke-linejoin="round"/>
+    </marker>
+
+    <style>
+      .card {
+        fill: #FFFFFF;
+        stroke: #42B7BA;
+        stroke-width: 3;
+      }
+
+      .connector {
+        fill: none;
+        stroke: #42B7BA;
+        stroke-width: 4;
+        stroke-dasharray: 15 13;
+        marker-end: url(#arrow);
+      }
+
+      .icon {
+        fill: none;
+        stroke: #1B2944;
+        stroke-width: 9;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1958"
+        height="376"
+        fill="#F4F7F7"/>
+
+  <!-- Dotted background pattern -->
+  <rect width="1958"
+        height="376"
+        fill="url(#dots)"/>
+
+  <!-- Dashed connectors -->
+  <path class="connector"
+        d="M381 178 H568"/>
+
+  <path class="connector"
+        d="M865 178 H1059"/>
+
+  <path class="connector"
+        d="M1350 178 H1552"/>
+
+  <!-- Rounded cards -->
+  <rect class="card"
+        x="109"
+        y="44"
+        width="272"
+        height="268"
+        rx="25"
+        filter="url(#shadow)"/>
+
+  <rect class="card"
+        x="594"
+        y="44"
+        width="271"
+        height="268"
+        rx="25"
+        filter="url(#shadow)"/>
+
+  <rect class="card"
+        x="1080"
+        y="44"
+        width="270"
+        height="268"
+        rx="25"
+        filter="url(#shadow)"/>
+
+  <rect class="card"
+        x="1564"
+        y="44"
+        width="270"
+        height="268"
+        rx="25"
+        filter="url(#shadow)"/>
+
+  <!-- Open-book icon -->
+  <g class="icon"
+     transform="translate(181 117) scale(5.35)">
+    <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+    <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+  </g>
+
+  <!-- Asterisk icon -->
+  <g class="icon"
+     transform="translate(665 113) scale(5.4)">
+    <path d="M12 6v12"/>
+    <path d="M17.196 9 6.804 15"/>
+    <path d="m6.804 9 10.392 6"/>
+  </g>
+
+  <!-- Checklist icon -->
+  <g class="icon"
+     transform="translate(1145 110) scale(5.25)">
+    <path d="m3 7 3 3 4-4"/>
+    <path d="M12 6h9"/>
+    <path d="m3 17 3 3 4-4"/>
+    <path d="M12 18h9"/>
+  </g>
+
+  <!-- Repeat icon -->
+  <g class="icon"
+     transform="translate(1627 109) scale(5.25)">
+    <path d="m2 9 3-3 3 3"/>
+    <path d="M20 15a4 4 0 0 1-4 4H5V6"/>
+    <path d="m22 15-3 3-3-3"/>
+    <path d="M4 9a4 4 0 0 1 4-4h11v13"/>
+  </g>
+
+</svg>
