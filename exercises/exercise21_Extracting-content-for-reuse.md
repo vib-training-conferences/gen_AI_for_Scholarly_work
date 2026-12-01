@@ -8,15 +8,15 @@ Time: 30 min (25 min work + 5 min plenary)
 
 ## Step 1: Choose your publication (2 min)
 
-Use your own PDF if you brought one. Otherwise take one from the shared `inputs/` folder, e.g.
-`.pdf`, `msb.20156351.pdf` or `gkad1025.pdf`.
+Use your own PDF if you brought one. Otherwise take one from the shared `inputs/` folder, e.g.`10.1111-tpj.14345.pdf` 
 
-Record the DOI in your provenance log **before** you start. The DOI, not the filename, is the
-identifier that survives.
+Record the DOI in your provenance log **before** you start. The DOI, not the filename, is the persistent identifier.
 
-## Step 2: Structured extraction, with source locations (8 min)
+## Step 2: Structured extraction, with source locations (5 min)
 
 Ask for a table, never prose. Prose cannot be checked; a table with locations can.
+
+Use Sonnet 5.5 medium.
 
 ```
 From the uploaded PDF in inputs only, extract:
@@ -49,40 +49,38 @@ Output two tables:
 
 Table (b) is the real deliverable. It is the reproducibility audit of the paper you are about to build on.
 
-## Step 4: Verify (7 min) — this is the exercise
+## Step 4: Verify (4 min)
 
 Open the PDF yourself. Pick **three rows at random** from Step 2 and check them against the paper.
 
 Mark each: ✅ correct · ⚠️ right value, wrong location · ❌ not in the paper.
 
-Then tell the colleague next to you your error count.
+## Step 5: Make it re-usable (7 min)
 
-## Step 5: Make it re-usable (5 min)
+Pick one and produce it, saving into `outputs/`. Try to do the poster as well in the time slot. If you are quick, do all three. 
 
-Pick one and produce it, saving into `outputs/`:
+Examples:
 
-- **A structured data file** — the claim table as CSV or YAML, so it can be merged with extractions from other papers later.
-- **A re-usable summary block** — 150 words plus the claim table, formatted to paste into a review draft.
-- **An interactive one-pager** — ask for a single self-contained HTML file showing the key claims and figures-as-described, with the DOI and the extraction date in the footer.
+- **A re-usable svg graphics** — from a png to an editable svg, or from a figure to a new svg with the same data but a different style.
+- **A poster** — ask for a poster based on the Center's template, showing the key claims and figures-as-described.
+- **Illustration based on a simple data file** — create the table as a CSV, so it can be merged with extractions from other papers later.
 
-Whatever you choose, require a footer containing: source DOI, model and version, extraction date,
-and "verified rows: X of Y".
+Whatever you choose, require a footer containing: source DOI, model and version, extraction date, and the save prompts as notes.md.
 
 Example prompts:
 
+**svg graphics**
 ```
-In outputs, create a svg file of the graphics in Figure 4 a. I would like to edit the file for a course.
+In outputs, create a svg file of the graphics in Figure 4 a. I would like to edit the file for a course presentation.
 ```
 
-```
-Based on the printed version Figure 5 b, create a Python script which would reproduce the illustration. Create an environment file (e.g. micromamba) with which the illustration could be reproduced. Create the associated input file(s) e.g. CSV file with the corresponding minimal headers. Write it in the figure scripts folder.
-```
+**Poster**
 
 ```
 Using the poster template in the inputs folder (20250724 VIB-PSB-Scientific poster.svg), create a poster about this software application. Keep the poster visual and do not overload it with text. Next to the images from the publication, two more images are in the input folder.
-Think about a narrative starting from a hook.
 
-For a scientific poster, especially one based on research data, I would reduce both the presentation and visual design to 5 essentials:
+Think about a narrative starting from a hook.
+For a scientific poster, especially one based on research data, reduce both the presentation and visual design to 5 essentials:
 
 One clear message
 The viewer should understand the main takeaway within 5–10 seconds.
@@ -108,13 +106,16 @@ The poster should attract from a distance, explain at arm's length, and provide 
 Propose a draft poster layout and content, and ask for feedback before finalizing it in outputs/poster.
 ```
 
+**illustration from a data file**
+```
+Based on the printed version Figure 5 b, create a Python script which would reproduce the illustration. Create an environment file (e.g. micromamba) with which the illustration could be reproduced. Create the associated input file(s) e.g. CSV file with the corresponding minimal headers. Write it in the figure scripts folder.
+```
+
 ## Step 6: Log it
 
 Append the row to `AI-provenance-log.md`, including your verification result from Step 4.
 
 ## Plenary debrief (5 min)
 
-- How many errors did your pair find, and what type were they?
 - Which part of the output would you be willing to put in a manuscript as-is? Which not?
-- If the same prompt is run next month on an updated model, what in your output should stay identical,
-  and what may legitimately change?
+- If the same prompt is run next month on an updated model, what in your output should stay identical, and what may legitimately change?
