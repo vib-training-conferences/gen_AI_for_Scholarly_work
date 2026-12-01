@@ -19,25 +19,25 @@ Screenshot it or point Claude Desktop at the PDF page.
 Describe this figure panel as a specification, not as code:
 - What is plotted on each axis, with units?
 - What is the geometry (points, bars, boxes, lines) and what does each visual element represent?
-- What does the error bar or shaded band represent — SD, SEM, CI? State NOT SPECIFIED if the
-  caption does not say.
+- What does the error bar or shaded band represent — SD, SEM, CI? State NOT SPECIFIED if the caption does not say.
 - What transformation or normalisation appears to have been applied?
 - What is n, and per what?
 
 For each item, say whether it is STATED in the paper (give the location) or INFERRED by you.
 ```
 
-Read the INFERRED items aloud to each other. Those are the reproducibility gaps.
+Read the INFERRED items. Those are the reproducibility gaps.
 
 ## Step 3: Generate synthetic data that matches the specification (5 min)
 
-You almost certainly do not have the underlying data. That is realistic and it is the point.
+You almost certainly do not have the underlying data. That is a realistic situation.  
 
 ```
-
+Create the synthetic data underpinning the graphs. Create the associated input file(s) e.g. CSV file with the corresponding minimal headers.  Add a comment block at the top stating clearly that this is SYNTHETIC data generated for a figure-reconstruction exercise and must never be presented as the published data. Write them in the figure scripts folder.
+Write out the code for generating the synthetic data together with an environment file (e.g. micromamba) with which the graph could be reproduced. Write it in the figure scripts folder.
+Indicate the random seed you used to generate the synthetic data. If you are using R, use set.seed(). If you are using Python, use numpy.random.seed() or random.seed().
 ```
-
-The seed is non-negotiable. Without it, the script is not reproducible even on your own machine.
+Check the created environment file and the synthetic data file(s) into your session folder. The environment file is important for reproducibility, as it allows others to recreate the same software environment you used to generate the figure. The seed is non-negotiable. Without it, the script is not reproducible even on your own machine.
 
 ## Step 4: Reconstruct the plot (8 min)
 
@@ -66,14 +66,12 @@ Create an environment file (e.g. micromamba) with which the graph could be repro
 Write out a markdown file with the description of how to reproduce this figure creation. What do I have to install stepwise to re-run your analysis?
 ```
 
-Run it. It will probably fail the first time — that is normal. Paste the error back rather than
-describing it, and iterate.
+Run it. It will probably fail the first time — that is normal. Paste the error back rather thandescribing it, and iterate.
 
 ## Step 5: The reviewer list (5 min)
 
 ```
-Produce a list titled "What this figure does not tell me", covering everything a
-reader would need from the authors to redo this analysis with the real data:
+Produce a list titled "What this figure does not tell me", covering everything a reader would need from the authors to redo this analysis with the real data:
 statistical test and its assumptions, multiple-testing correction, exclusion
 criteria, batch handling, software versions, and the raw data location.
 ```
@@ -82,8 +80,7 @@ Compare it with the "MISSING" table from Exercise 21. The overlap is your reprod
 
 ## Step 6: Save and log (4 min)
 
-Save into `outputs/`: the script, the generated figure, and the "what this figure does not tell me"
-list. Append the provenance row, including the exact model version and the random seed.
+Save into `outputs/`: the script, the generated figure, and the "what this figure does not tell me" list as a markdown session file. Append the provenance row, including the exact model version and the random seed.
 
 ## Debrief (5 min)
 
