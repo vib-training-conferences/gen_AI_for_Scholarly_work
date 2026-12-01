@@ -5,7 +5,7 @@ critique its blueprint against your own sources. The Skill produces a **paragrap
 blueprint, not prose** — judging it is your job.
 
 Grouping: in pairs
-Time: 20 min
+Time: 15 min
 
 Prerequisite: Exercise 24 — the skill is installed and triggers.
 
@@ -14,18 +14,21 @@ Prerequisite: Exercise 24 — the skill is installed and triggers.
 Use your own completed search if you have one. Otherwise use the PDFs in `~/claude-workshop/inputs/`
 plus the prepared source files in `exercises/data/0*_ea_intro_planner_*.txt`.
 
-Write down, before you start, the one-sentence claim your introduction has to arrive at. If you
-cannot write it, the Skill cannot either — and that is a finding about your literature search, not
-about the tool.
+Write down, before you start, the one-sentence claim your introduction has to arrive at. If you cannot write it, the Skill cannot either.
 
 ## Step 2: Start the Skill (2 min)
 
 In a new chat in your Project:
 
 ```
-I have finished a literature search on <topic>. Help me plan the introduction
-for a paper arguing <your one-sentence claim>. My sources are in
-~/claude-workshop/inputs/ and in <paths to the data files>.
+I have finished a literature search on <topic>. Help me plan the introduction for a paper arguing <your one-sentence claim>.
+Follow the phases of the skill and write out the requested temporary file in output and the blueprint in the blueprint folder. 
+```
+
+Example:
+```
+<topic> complexes and proteomics data
+<claim> The complexome contextualizes proteomics data to fingerprint biological states and highlight perturbed functional modules in disease
 ```
 
 If the Skill does not pick up, name it explicitly:
@@ -33,6 +36,10 @@ If the Skill does not pick up, name it explicitly:
 ```
 Start the Intro planner skill (ea-intro-planner)
 ```
+
+Note: This instruction could be added to the general project instructions, too.
+
+"Follow the phases of the skill and write out the requested temporary file in output and the blueprint in the blueprint folder." 
 
 ## Step 3: Control the flow (8 min)
 
