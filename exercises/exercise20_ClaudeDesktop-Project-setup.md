@@ -8,6 +8,7 @@ Time: 15 min
 
 ## Step 1: Get the project template
 
+On your computer, create a folder `claude-workshop` in your home directory. This is where you will keep the Project and its files.
 Use the template in the course repository: `templates/claude-project-template/`.
 
 - Copy the folder `templates/claude-project-template/` to `~/claude-workshop/`. Git is not required.
@@ -23,7 +24,10 @@ Find the model and version you are actually running: Claude Desktop → Settings
 
 ## Step 3: Create a Project
 
-In Claude Desktop, create a Project named `Workshop <your name>`. Add the folder `~/claude-workshop/` as the project folder.
+In Claude Desktop, create a Project named `Workshop <your name>`. 
+Add the folder `claude-workshop` as the project folder.
+
+![project setup](../images/exercise20_ClaudeDesktop-Project-setup.png)
 
 ## Step 4: Write project instructions
 
@@ -43,6 +47,7 @@ page, table or figure it came from. If something is not in the sources, write
 "NOT IN SOURCES" instead of inferring it. Never produce a reference I did not
 give you. Use British English and short sentences.
 ```
+![project instructions](../images/exercise20_ClaudeDesktop-Project-instructions.png)
 
 ## Step 5: Write global instructions
 
