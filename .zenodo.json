@@ -1,13 +1,14 @@
 {
   "title": "Introduction to Generative AI",
-  "version": "v2026.03.27",
+  "version": "v2026.10.27",
   "license": "CC-BY",
   "upload_type": "lesson",
-  "description": "<p>This hands-on class aims to provide you the necessary skills to effectively use a selection of Generative AI tools in an interdisciplinary way.<\/p>",
+  "description": "<p>During this training, you will explore different AI tools to support tasks from literature reviews to content drafting, summarization, and visualization. We will also show how you can leverage AI agents to execute actions based on predefined context and instructions.<\/p>",
   "keywords": [
     "Generative AI",
     "NotebookLM",
-    "Microsoft Copilot"
+    "Microsoft Copilot",
+    "Agents"
   ],
   "access_right": "open",
   "language": "eng",
