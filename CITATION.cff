@@ -18,18 +18,18 @@ contact:
   family-names: Botzki
   affiliation: VIB
   orcid: 0000-0001-6691-4233
-title: "Introduction to Strategic use of Generative AI in Research"
+title: "Application of generative AI for scholarly work"
 version: v1.0.0
 doi: ~
-date-released: 2026-03-27
+date-released: 2026-12-29
 keywords:
 - Generative AI
 - training material
 license: CC-BY
-repository-code: https://github.com/vib-training-conferences/introduction-to-generative-ai/
+repository-code: https://github.com/vib-training-conferences/gen_AI_for_Scholarly_work/
 type: lesson
-abstract: "Hands-on training material for the Introduction to Strategic Use of Generative AI tools"
+abstract: "Hands-on training material for the course Application of generative AI for scholarly work https://training.vib.be/all-trainings/application-generative-ai-scholarly-work"
 identifiers:
 - type: url
-  value: https://github.com/vib-training-conferences/introduction-to-generative-ai/
-  version: v2026.03.27
+  value: https://github.com/vib-training-conferences/gen_AI_for_Scholarly_work/
+  version: v2026.10.27
