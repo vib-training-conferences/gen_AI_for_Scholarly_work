@@ -28,7 +28,7 @@ keywords:
 license: CC-BY
 repository-code: https://github.com/vib-training-conferences/gen_AI_for_Scholarly_work/
 type: lesson
-abstract: "Hands-on training material for the course Application of generative AI for scholarly work https://training.vib.be/all-trainings/application-generative-ai-scholarly-work"
+abstract: "Hands-on training material for the course Application of generative AI for scholarly work https://training.vib.be/all-trainings/application-generative-ai-scholarly-work - During this training, you will explore different AI tools to support tasks from literature reviews to content drafting, summarization, and visualization. We will also show how you can leverage AI agents to execute actions based on predefined context and instructions."
 identifiers:
 - type: url
   value: https://github.com/vib-training-conferences/gen_AI_for_Scholarly_work/
